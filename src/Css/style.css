@@ -1,0 +1,249 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.light-mode {
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+.dark-mode {
+  background-color: #212529;
+  color: #f8f9fa;
+}
+
+.section {
+  padding: 100px 0;
+  min-height: 100vh;
+}
+
+.home-section {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.stat-card {
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.btn-custom {
+  background-color: #007bff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+}
+
+.btn-custom:hover {
+  background-color: #0056b3;
+}
+
+.skill-bar {
+  background-color: #e9ecef;
+  border-radius: 10px;
+  height: 10px;
+}
+
+.skill-fill {
+  background-color: #007bff;
+  height: 100%;
+  border-radius: 10px;
+  width: 0;
+  transition: width 1s;
+}
+
+.timeline {
+  padding-left: 30px;
+}
+
+.timeline-item {
+  margin-bottom: 20px;
+  padding-left: 20px;
+  border-left: 2px solid #007bff;
+}
+
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Home  */
+
+/* Fade text animation */
+.role-text {
+  transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.fade-show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-hide {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+/* Slide animations */
+.slide-in-left {
+  animation: slideLeft 1s ease forwards;
+}
+
+.slide-in-right {
+  animation: slideRight 1s ease forwards;
+}
+
+@keyframes slideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 1.2s ease forwards;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Hero image effect */
+
+.hero-img {
+  transition: transform 0.4s ease;
+}
+.hero-img:hover {
+  transform: scale(1.03);
+}
+
+/* Skills */
+.modern-skill-section {
+  background: linear-gradient(120deg, #f0f7ff, #ffffff);
+}
+
+.glass-effect {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.glass-effect:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.img-wrap {
+  height: 80px;
+  width: 80px;
+  border-radius: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px;
+  box-shadow: 0 6px 20px rgba(0, 123, 255, 0.3);
+}
+
+.skill-img {
+  height: 50px;
+  width: 50px;
+  object-fit: contain;
+}
+
+.progress {
+  height: 10px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #e7e7e7;
+}
+
+.progress-bar {
+  background: linear-gradient(90deg, #0d6efd, #4e9bff);
+  transition: width 1.4s ease;
+}
+
+/*   Contect  */
+
+.contact-btn {
+  transition: 0.5s;
+}
+
+.contact-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.social-icons .social-icon {
+  font-size: 1.8rem;
+  width: 50px;
+  height: 50px;
+  background: #fff;
+  border-radius: 50%;
+  color: #212529;
+  transition: transform 0.3s, background 0.3s, color 0.3s;
+  text-align: center;
+}
+
+.social-icons .social-icon i {
+  line-height: 50px;
+}
+
+.social-icons .social-icon:hover {
+  transform: scale(1.05);
+  background: #0d6efd;
+  color: #fff;
+}
+
+/*  Resume  */
+
+.timeline-card {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease-in-out;
+}
+
+.timeline-card.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.timeline-img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.section .btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
