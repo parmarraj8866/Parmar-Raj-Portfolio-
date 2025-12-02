@@ -86,7 +86,7 @@ export const projects = [
         desc: "A responsive electronics store website built with HTML, CSS, Bootstrap, JavaScript, React and JSON-Server.",
         img: electroMart,
         live: "https://electromart8866.netlify.app",
-        github: "#",
+        github: "https://github.com/parmarraj8866/ElectroMart.git",
     },
 
     {

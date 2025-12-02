@@ -34,7 +34,7 @@ function Resume({ darkMode }) {
                   alt={edu.degree}
                   className="timeline-img rounded-circle"
                 />
-                <div>
+                <div className="text-dark">
                   <h5>{edu.degree}</h5>
                   <small className="text-muted">
                     {edu.school} — {edu.period}
@@ -57,10 +57,9 @@ function Resume({ darkMode }) {
 
         <div className="text-center">
           <a
-            href="../assets/Raj--FulstackDeveloper.pdf"
+            href="../../public/Raj--FulstackDeveloper.pdf"
             className="btn btn-primary btn-lg"
-            target="_blank"
-            rel="noopener noreferrer"
+            download
           >
             Download Resume
           </a>

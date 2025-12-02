@@ -4,7 +4,7 @@ function Contact({ darkMode }) {
   return (
     <section
       id="contact"
-      className={`section py-5 bg-${darkMode ? "light-mode" : "dark-mode"}`}
+      className={`section bg-${darkMode ? "light-mode" : "dark-mode"}`}
     >
       <div className="container text-center">
         <h2 className="mb-4">Contact Me</h2>
@@ -20,9 +20,8 @@ function Contact({ darkMode }) {
             </div>
           ))}
         </div>
-
         <a
-          href="mailto:your-email@example.com"
+          href="mailto:rajparmar112005@gmail.com"
           className="btn btn-primary btn-lg mt-3"
         >
           Send Email
