@@ -1,4 +1,4 @@
-function Contact() {
+function Contact({ darkMode }) {
   const socialLinks = [
     { icon: "bi-github", url: "https://github.com/yourusername" },
     { icon: "bi-linkedin", url: "https://linkedin.com/in/yourusername" },
@@ -8,11 +8,13 @@ function Contact() {
   ];
 
   return (
-    <section id="contact" className="section py-5 bg-light">
+    <section
+      id="contact"
+      className={`section py-5 bg-${darkMode ? "light-mode" : "dark-mode"}`}
+    >
       <div className="container">
         <h2 className="text-center mb-4">Contact Me</h2>
 
-        {/* Social Icons */}
         <div className="d-flex justify-content-center align-items-center gap-4 mb-5 social-icons">
           {socialLinks.map((social, index) => (
             <a

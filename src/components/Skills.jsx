@@ -1,49 +1,7 @@
 import { useEffect } from "react";
+import { skills } from "../Data/arrStore";
 
-function Skills() {
-  const skills = [
-    {
-      name: "CSS",
-      level: "90%",
-      img: "https://cdn-icons-png.flaticon.com/512/732/732212.png",
-    },
-    {
-      name: "CSS",
-      level: "90%",
-      img: "https://cdn-icons-png.flaticon.com/512/732/732190.png",
-    },
-    {
-      name: "JavaScript",
-      level: "85%",
-      img: "https://cdn-icons-png.flaticon.com/512/5968/5968292.png",
-    },
-    {
-      name: "React",
-      level: "80%",
-      img: "https://cdn-icons-png.flaticon.com/512/1126/1126012.png",
-    },
-    {
-      name: "Bootstrap",
-      level: "80%",
-      img: "https://cdn-icons-png.flaticon.com/512/5968/5968672.png",
-    },
-    {
-      name: "Node.js",
-      level: "70%",
-      img: "https://cdn-icons-png.flaticon.com/512/919/919825.png",
-    },
-    {
-      name: "C++",
-      level: "75%",
-      img: "https://cdn-icons-png.flaticon.com/512/6132/6132222.png",
-    },
-    {
-      name: "jQuery",
-      level: "75%",
-      img: "https://cdn-icons-png.flaticon.com/512/919/919831.png",
-    },
-  ];
-
+function Skills(darkMode) {
   useEffect(() => {
     const obs = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
@@ -57,7 +15,10 @@ function Skills() {
   }, []);
 
   return (
-    <section id="skills" className="py-5 modern-skill-section">
+    <section
+      id="skills"
+      className={`py-5 bg-${darkMode ? "light-mode " : "dark-mode"}`}
+    >
       <div className="container">
         <h2 className="text-center mb-5 fw-bold">My Skills</h2>
 
@@ -70,17 +31,6 @@ function Skills() {
                 </div>
 
                 <h5 className="fw-semibold">{skill.name}</h5>
-
-                <div className="progress mt-3">
-                  <div
-                    className="progress-bar skill-fill"
-                    role="progressbar"
-                    style={{ width: "0%" }}
-                    data-width={skill.level}
-                  >
-                    {skill.level}
-                  </div>
-                </div>
               </div>
             </div>
           ))}

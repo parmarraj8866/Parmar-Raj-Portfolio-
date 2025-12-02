@@ -37,16 +37,6 @@ function Navbar({ toggleDarkMode, darkMode }) {
               </a>
             </li>
             <li className="nav-item">
-              <a className="nav-link" href="#experience">
-                Experience
-              </a>
-            </li>
-            <li className="nav-item">
-              <a className="nav-link" href="#testimonials">
-                Testimonials
-              </a>
-            </li>
-            <li className="nav-item">
               <a className="nav-link" href="#contact">
                 Contact
               </a>

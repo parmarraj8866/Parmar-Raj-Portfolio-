@@ -2,14 +2,12 @@ function About() {
   return (
     <section id="about" className="section py-5">
       <div className="container">
-        {/* Heading */}
         <div className="text-center mb-5 fade-in">
           <h2 className="fw-bold">About Me</h2>
           <div className="underline mx-auto"></div>
         </div>
 
         <div className="row align-items-center">
-          {/* IMAGE */}
           <div className="col-md-6 mb-4 slide-in-left text-center">
             <img
               src="https://t4.ftcdn.net/jpg/02/14/74/61/360_F_214746128_31JkeaP6rU0NzzzdFC4khGkmqc8noe6h.jpg"
@@ -18,7 +16,6 @@ function About() {
             />
           </div>
 
-          {/* TEXT */}
           <div className="col-md-6 slide-in-right">
             <h3 className="fw-bold mb-3">Who I Am</h3>
 
@@ -38,15 +35,15 @@ function About() {
             <ul className="list-unstyled mb-4 about-list">
               <li>
                 <i className="bi bi-check-circle-fill text-primary me-2"></i>
-                Started coding early
+                Started learning to code out of curiosity
               </li>
               <li>
                 <i className="bi bi-check-circle-fill text-primary me-2"></i>
-                Skilled in JavaScript & React
+                Comfortable with JavaScript, React, Node.js, Express and MongoDB{" "}
               </li>
               <li>
                 <i className="bi bi-check-circle-fill text-primary me-2"></i>
-                Worked on real world projects
+                Enjoy building real projects and solving practical problems
               </li>
             </ul>
 

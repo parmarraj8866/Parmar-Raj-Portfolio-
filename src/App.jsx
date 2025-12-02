@@ -6,7 +6,6 @@ import Skills from "./components/Skills";
 import Projects from "./components/Projects";
 import Contact from "./components/Contact";
 import "./Css/style.css";
-// import "bootstrap-icons/font/bootstrap-icons.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 import Resume from "./components/Resume";
 
@@ -23,10 +22,10 @@ function App() {
       <Navbar toggleDarkMode={toggleDarkMode} darkMode={darkMode} />
       <Home />
       <About />
-      <Skills />
-      <Projects />
-      <Contact />
-      <Resume />
+      <Skills mode={darkMode} />
+      <Projects mode={darkMode} />
+      <Contact mode={darkMode} />
+      <Resume mode={darkMode} />
     </>
   );
 }

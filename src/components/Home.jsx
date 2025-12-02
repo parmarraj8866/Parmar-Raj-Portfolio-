@@ -4,7 +4,7 @@ function Home() {
   const roles = [
     "Fullstack Developer",
     "Frontend Developer",
-    "UI/UX Designer",
+    "Backend Developer",
     "Web Developer",
   ];
 
@@ -28,7 +28,6 @@ function Home() {
     <section id="home" className="section d-flex align-items-center py-5">
       <div className="container">
         <div className="row align-items-center">
-          {/* TEXT */}
           <div className="col-md-6 mb-4 slide-in-left">
             <h1 className="display-4 fs-1 fw-bold mb-3">
               I am{" "}
