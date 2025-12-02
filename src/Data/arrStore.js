@@ -1,3 +1,8 @@
+import coffeeWeb from '../assets/Coffee Website.png'
+import Tic_Tac_Toe_game from '../assets/Tic tac toe.png'
+import electroMart from '../assets/electroMart.png'
+import foodorder from '../assets/foodorder.png'
+
 export const education = [
     {
         degree: "Full Stack Development",
@@ -16,7 +21,6 @@ export const education = [
             "Undergraduate course in Commerce, focusing on accounting, finance, and business studies.",
     },
 ];
-
 
 export const skills = [
     {
@@ -65,45 +69,40 @@ export const skills = [
 export const projects = [
     {
         title: "Coffee Website",
-        desc: "A modern website for coffee shop with responsive design and interactive UI.",
-        img: "https://via.placeholder.com/400x250?text=Todo+List+App",
-        live: "raj-coffee-website.netlify.app",
+        desc: "A modern coffee shop website built with HTML, CSS and JavaScript.",
+        img: coffeeWeb,
+        live: "https://raj-coffee-website.netlify.app",
         github: "https://github.com/parmarraj8866/Coffee.Website.git",
     },
     {
         title: "Tic Tac Toe",
-        desc: "A simple and interactive Tic Tac Toe game built with React, featuring clean UI and smooth gameplay.",
-        img: "https://via.placeholder.com/400x250?text=Tic+Tac+Toe",
+        desc: "A simple and interactive Tic Tac Toe game built with Javascript, featuring clean UI and smooth gameplay.",
+        img: Tic_Tac_Toe_game,
         live: "https://raj-tic-tac-toe.netlify.app",
         github: "https://github.com/parmarraj8866/Tic_Tac_Toe-Game.git",
+    },
+    {
+        title: "Electro Mart Website",
+        desc: "A responsive electronics store website built with HTML, CSS, Bootstrap, JavaScript, React and JSON-Server.",
+        img: electroMart,
+        live: "https://electromart8866.netlify.app",
+        github: "#",
+    },
+
+    {
+        title: "Food Order Website",
+        desc: "A simple and responsive food ordering website built with React.",
+        img: foodorder,
+        live: "https://raj-food-redux-toolkit.netlify.app",
+        github: "https://github.com/parmarraj8866/Redux-Builder-React-.git",
     }
-    ,
-    {
-        title: "Note App",
-        desc: "Create, edit, and organize notes in a clean interface using React.",
-        img: "https://via.placeholder.com/400x250?text=Note+App",
-        live: "#",
-        github: "#",
-    },
-    {
-        title: "Weather App",
-        desc: "A real-time weather app showing forecast, temperature, and conditions.",
-        img: "https://via.placeholder.com/400x250?text=Weather+App",
-        live: "#",
-        github: "#",
-    },
-    {
-        title: "Portfolio App",
-        desc: "Showcase your work and skills with a dynamic portfolio web app.",
-        img: "https://via.placeholder.com/400x250?text=Portfolio+App",
-        live: "#",
-        github: "#",
-    },
-    {
-        title: "Blog Platform",
-        desc: "A fully functional blog platform built with React and Node.js.",
-        img: "https://via.placeholder.com/400x250?text=Blog+Platform",
-        live: "#",
-        github: "#",
-    },
+
+];
+
+
+export const contactDetails = [
+    { label: "Name", value: "Parmar Raj" },
+    { label: "Email", value: "rajparmar112005@gmail.com" },
+    { label: "Mobile", value: "+91 8866856418" },
+    { label: "Location", value: "Ahmedabad, Gujarat" },
 ];

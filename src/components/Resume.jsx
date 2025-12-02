@@ -57,7 +57,7 @@ function Resume({ darkMode }) {
 
         <div className="text-center">
           <a
-            href="../assets/RAJ Resume 2.pdf"
+            href="../assets/Raj--FulstackDeveloper.pdf"
             className="btn btn-primary btn-lg"
             target="_blank"
             rel="noopener noreferrer"

@@ -9,15 +9,15 @@ function Projects(darkMode) {
       <div className="container">
         <h2 className="text-center mb-4">My Projects</h2>
 
-        <div className="row g-4">
+        <div className="row g-4 justify-content-center">
           {projects.map((p, i) => (
-            <div key={i} className="col-md-4">
-              <div className="card h-100 shadow-sm border-0 project-card">
+            <div key={i} className="col-md-4 ">
+              <div className="card h-100 shadow-sm border-0 project-card ">
                 <img
                   src={p.img}
                   width={"250px"}
                   height={"250px"}
-                  className="card-img-top py-2"
+                  className="card-img-top border rounded-2"
                   alt={p.title}
                 />
 
