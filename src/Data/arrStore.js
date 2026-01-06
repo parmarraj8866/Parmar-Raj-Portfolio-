@@ -24,45 +24,59 @@ export const education = [
 
 export const skills = [
     {
-        name: "CSS",
-        level: "90%",
+        name: "Html",
         img: "https://cdn-icons-png.flaticon.com/512/732/732212.png",
     },
     {
         name: "CSS",
-        level: "90%",
         img: "https://cdn-icons-png.flaticon.com/512/732/732190.png",
     },
     {
         name: "JavaScript",
-        level: "85%",
         img: "https://cdn-icons-png.flaticon.com/512/5968/5968292.png",
     },
     {
         name: "React",
-        level: "80%",
         img: "https://cdn-icons-png.flaticon.com/512/1126/1126012.png",
     },
     {
         name: "Bootstrap",
-        level: "80%",
         img: "https://cdn-icons-png.flaticon.com/512/5968/5968672.png",
     },
     {
         name: "Node.js",
-        level: "70%",
         img: "https://cdn-icons-png.flaticon.com/512/919/919825.png",
     },
     {
         name: "C++",
-        level: "75%",
         img: "https://cdn-icons-png.flaticon.com/512/6132/6132222.png",
     },
     {
         name: "jQuery",
-        level: "75%",
         img: "https://cdn-icons-png.flaticon.com/512/919/919831.png",
     },
+    {
+        name: "MongoDB",
+        img: "https://www.vectorlogo.zone/logos/mongodb/mongodb-icon.svg"
+    },
+    {
+        name: "Mongoose",
+        img: "https://cdn-icons-png.flaticon.com/512/5968/5968705.png"
+    },
+    {
+        name: "Express.js",
+        img: "https://www.vectorlogo.zone/logos/expressjs/expressjs-icon.svg"
+    },
+    {
+        name: "Git",
+        img: "https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg"
+    },
+    {
+        name: "GitHub",
+        img: "https://www.vectorlogo.zone/logos/github/github-icon.svg"
+    }
+
+
 ];
 
 
