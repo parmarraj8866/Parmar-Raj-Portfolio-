@@ -1,6 +1,7 @@
+
 function About() {
   return (
-    <section id="about" className="section py-5">
+    <section id="about" className="section">
       <div className="container">
         <div className="text-center mb-5 fade-in">
           <h2 className="fw-bold">About Me</h2>
@@ -8,16 +9,10 @@ function About() {
         </div>
 
         <div className="row align-items-center">
-          <div className="col-md-6 mb-4 slide-in-left text-center">
-            <img
-              src="https://t4.ftcdn.net/jpg/02/14/74/61/360_F_214746128_31JkeaP6rU0NzzzdFC4khGkmqc8noe6h.jpg"
-              alt="About"
-              className="img-fluid rounded shadow-lg about-img"
-            />
-          </div>
+      
 
-          <div className="col-md-6 slide-in-right">
-            <h3 className="fw-bold mb-3">Who I Am</h3>
+          <div className=" slide-in-right">
+            <h3 className="fw-normal mb-3">Who I Am</h3>
 
             <p className="lead mb-4">
               I am a Fullstack Developer with a passion for creating dynamic and

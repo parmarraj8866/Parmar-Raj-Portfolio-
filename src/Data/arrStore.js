@@ -115,7 +115,7 @@ export const projects = [
 
 
 export const contactDetails = [
-    { label: "Name", value: "Parmar Raj" },
+    { label: "Name", value: "Parmar Raj Arvindbhai" },
     { label: "Email", value: "rajparmar112005@gmail.com" },
     { label: "Mobile", value: "+91 8866856418" },
     { label: "Location", value: "Ahmedabad, Gujarat" },

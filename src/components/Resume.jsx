@@ -1,5 +1,7 @@
 import { useEffect } from "react";
 import { education } from "../Data/arrStore";
+import myimage from "../assets/MyImage.jpeg";
+import myResume from "../../public/Full Stack Developer - RAJ.pdf";
 
 function Resume({ darkMode }) {
   useEffect(() => {
@@ -48,19 +50,20 @@ function Resume({ darkMode }) {
 
         <div className="text-center my-5">
           <img
-            src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+            src={myimage}
             alt="Resume Preview"
-            className="img-fluid rounded shadow-lg"
-            style={{ maxWidth: "300px" }}
+            className="img-fluid shadow-lg"
+            style={{
+              width: "250px",
+              height: "250px",
+              objectFit: "cover",
+              borderRadius: "50%",
+            }}
           />
         </div>
 
         <div className="text-center">
-          <a
-            href="../../public/Raj--FulstackDeveloper.pdf"
-            className="btn btn-primary btn-lg"
-            download
-          >
+          <a href={myResume} className="btn btn-primary btn-lg" download>
             Download Resume
           </a>
         </div>

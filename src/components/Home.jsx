@@ -1,11 +1,13 @@
 import { useEffect, useState } from "react";
+import myimage from "../assets/MyImage.jpeg";
 
 function Home() {
   const roles = [
-    "Fullstack Developer",
-    "Frontend Developer",
+    "Full Stack Developer",
+    "MERN Stack Developer",
+    "Frontend Specialist",
     "Backend Developer",
-    "Web Developer",
+    "Web Application Developer",
   ];
 
   const [index, setIndex] = useState(0);
@@ -58,8 +60,13 @@ function Home() {
 
           <div className="col-md-6 text-center slide-in-right">
             <img
-              src="https://t4.ftcdn.net/jpg/02/14/74/61/360_F_214746128_31JkeaP6rU0NzzzdFC4khGkmqc8noe6h.jpg"
-              className="img-fluid rounded shadow-lg hero-img"
+              src={myimage}
+              style={{
+                width: "500px",
+                height: "400px",
+                objectFit: "cover",
+              }}
+              className="img-fluid rounded-4 shadow-lg hero-img"
               alt="Developer"
             />
           </div>

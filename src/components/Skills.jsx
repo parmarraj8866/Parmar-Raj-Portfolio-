@@ -26,11 +26,11 @@ function Skills(darkMode) {
           {skills.map((skill, i) => (
             <div className="col-md-4" key={i}>
               <div className="skill-card glass-effect shadow-sm p-4 rounded text-center">
-                <div className="img-wrap mx-auto mb-3">
-                  <img src={skill.img} alt={skill.name} className="skill-img" />
+                <div className="img-wrap mx-auto mb-3 bg-light">
+                  <img src={skill.img} alt={skill.name} className="skill-img " />
                 </div>
 
-                <h5 className="fw-semibold">{skill.name}</h5>
+                <h5 className={`fw-semibold text-${darkMode ? "dark" : "light"}`}>{skill.name}</h5>
               </div>
             </div>
           ))}
