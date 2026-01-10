@@ -4,10 +4,10 @@ import myimage from "../../public/MyImage.jpeg";
 function Home() {
   const roles = [
     "Full Stack Developer",
-    "MERN Stack Developer",
+    // "MERN Stack Developer",
     "Frontend Specialist",
     "Backend Developer",
-    "Web Application Developer",
+    "Web Developer",
   ];
 
   const [index, setIndex] = useState(0);
@@ -30,11 +30,11 @@ function Home() {
     <section id="home" className="section d-flex align-items-center py-5">
       <div className="container">
         <div className="row align-items-center">
-          <div className="col-md-6 mb-4 slide-in-left">
+          <div className="col-md-6 mb-4 mt-5 slide-in-left">
             <h1 className="display-4 fs-1 fw-bold mb-3">
-              I am{" "}
+              I am {" "}
               <span
-                className={`text-primary fs-1 role-text ${
+                className={`text-primary fs-2 role-text ${
                   fade ? "fade-show" : "fade-hide"
                 }`}
               >
