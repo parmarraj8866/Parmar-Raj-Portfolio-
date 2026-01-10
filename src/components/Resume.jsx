@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { education } from "../Data/arrStore";
-import myimage from "../assets/MyImage.jpeg";
+import myimage from "../../public/MyImage.jpeg";
 import myResume from "../../public/Full Stack Developer - RAJ.pdf";
 
 function Resume({ darkMode }) {

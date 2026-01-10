@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import myimage from "../assets/MyImage.jpeg";
+import myimage from "../../public/MyImage.jpeg";
 
 function Home() {
   const roles = [
