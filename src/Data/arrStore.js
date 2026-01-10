@@ -1,5 +1,5 @@
 import coffeeWeb from "../assets/CoffeeWebsite.png";
-import TicTacToeGame from "../assets/TicTacToe.png";
+import TicTacToeGame from "../assets/Tictactoe.png";
 import electroMart from "../assets/ElectroMart.png";
 import foodorder from "../assets/foodorder.png";
 
@@ -92,7 +92,7 @@ export const projects = [
     {
         title: "Tic Tac Toe",
         desc: "A simple and interactive Tic Tac Toe game built with Javascript, featuring clean UI and smooth gameplay.",
-        img: Tic_Tac_Toe_game,
+        img: TicTacToeGame,
         live: "https://raj-tic-tac-toe.netlify.app",
         github: "https://github.com/parmarraj8866/Tic_Tac_Toe-Game.git",
     },
