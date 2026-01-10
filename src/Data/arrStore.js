@@ -1,6 +1,7 @@
 import coffeeWeb from '../assets/Coffee Website.png'
 import Tic_Tac_Toe_game from '../assets/Tic tac toe.png'
 import electroMart from '../assets/ElectroMart.png'
+
 import foodorder from '../assets/foodorder.png'
 
 export const education = [
