@@ -1,8 +1,8 @@
-import coffeeWeb from '../../src/assets/Coffee Website.png'
-import Tic_Tac_Toe_game from '../../src/assets/Tic tac toe.png'
-import electroMart from '../../src/assets/ElectroMart.png'
+import coffeeWeb from "../assets/CoffeeWebsite.png";
+import TicTacToeGame from "../assets/TicTacToe.png";
+import electroMart from "../assets/ElectroMart.png";
+import foodorder from "../assets/foodorder.png";
 
-import foodorder from '../../src/assets/foodorder.png'
 
 export const education = [
     {
