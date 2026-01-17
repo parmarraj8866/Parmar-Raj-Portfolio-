@@ -95,7 +95,7 @@ export const projects = [
         desc: "A full-stack clothes e-commerce website built using the MERN stack (MongoDB, Express, React, Node.js), featuring user authentication, product management, shopping cart, and secure order processing.",
         img: clothesWebsite,
         // live: "https://696b269b77da3fa2c14eca70--raj-webclothes-8866.netlify.app",
-        live: "https://696b326de3a408000857244b--raj-webclothes-8866.netlify.app",
+        live: "https://696b3b7a343b64000992ad01--raj-webclothes-8866.netlify.app",
         github: "https://github.com/parmarraj8866/MERN-Stack-Clothes-Website.git",
     },
     {
