@@ -12,11 +12,14 @@ function Projects(darkMode) {
         <div className="row g-4 justify-content-center">
           {projects.map((p, i) => (
             <div key={i} className="col-md-4 ">
-              <div className="card h-100 shadow-sm border-0 project-card ">
+              <div className="card shadow-sm border-0 project-card ">
                 <img
                   src={p.img}
-                  width={"250px"}
-                  height={"250px"}
+                  style={{
+                    objectFit: "cover",
+                    width : "100%",
+                    height : "200px"
+                  }}
                   className="card-img-top border rounded-2"
                   alt={p.title}
                 />
