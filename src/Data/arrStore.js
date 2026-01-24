@@ -3,6 +3,7 @@ import TicTacToeGame from "../../public/Tictactoe.png";
 import electroMart from "../../public/ElectroMart.png";
 import foodorder from "../../public/foodorder.png";
 import clothesWebsite from "../../public/MERN Stack Clothes Website.png";
+import productManagementAdmin from "../../public/Dashboard-View.png";
 
 
 export const education = [
@@ -83,37 +84,54 @@ export const skills = [
 
 
 export const projects = [
+
+    {
+        title: "Clothes E-Commerce Website",
+        tech: "MongoDB, Express, React, Node.js (MERN Stack)",
+        desc: "A full-stack clothes e-commerce website built using the MERN stack (MongoDB, Express, React, Node.js), featuring user authentication, product management, shopping cart, and secure order processing.",
+        img: clothesWebsite,
+        live: "https://raj-webclothes-8866.netlify.app/login",
+        github: "https://github.com/parmarraj8866/MERN-Stack-Clothes-Website.git",
+    },
+
+
+    {
+        title: "Product Management Admin Panel",
+        tech: "MongoDB, Express, React, Node.js (MERN Stack)",
+        desc: "A full-stack MERN product management admin panel featuring secure authentication, category and product management, real-time dashboard analytics, and investment tracking in a modern admin interface.",
+        img: productManagementAdmin,
+        live: "https://project-management-panel-raj8866.netlify.app",
+        github: "https://github.com/parmarraj8866/MERN-Stack--Product-Management-Admin-Panel.git",
+    },
     {
         title: "Coffee Website",
+        tech: "HTML, CSS, JavaScript",
         desc: "A modern and responsive coffee shop website built using HTML, CSS, and JavaScript, featuring an attractive UI, smooth animations, and user-friendly layout.",
         img: coffeeWeb,
         live: "https://raj-coffee-website.netlify.app",
         github: "https://github.com/parmarraj8866/Coffee.Website.git",
     },
     {
-        title: "Clothes E-Commerce Website",
-        desc: "A full-stack clothes e-commerce website built using the MERN stack (MongoDB, Express, React, Node.js), featuring user authentication, product management, shopping cart, and secure order processing.",
-        img: clothesWebsite,
-        // live: "https://696b269b77da3fa2c14eca70--raj-webclothes-8866.netlify.app",
-        live: "https://raj-webclothes-8866.netlify.app",
-        github: "https://github.com/parmarraj8866/MERN-Stack-Clothes-Website.git",
+
+        title: "Electro Mart Website",
+        tech: "HTML, CSS, Bootstrap, JavaScript, React, JSON Server",
+        desc: "A responsive electronics e-commerce website built using HTML, CSS, Bootstrap, JavaScript, React, and JSON Server, featuring product listings and dynamic data handling.",
+        img: electroMart,
+        live: "https://electromart8866.netlify.app",
+        github: "https://github.com/parmarraj8866/ElectroMart.git",
     },
+
     {
         title: "Tic Tac Toe",
+        tech: "JavaScript, HTML, CSS",
         desc: "A simple and interactive Tic Tac Toe game developed using JavaScript, featuring clean UI design, smooth gameplay, and responsive interactions.",
         img: TicTacToeGame,
         live: "https://raj-tic-tac-toe.netlify.app",
         github: "https://github.com/parmarraj8866/Tic_Tac_Toe-Game.git",
     },
     {
-        title: "Electro Mart Website",
-        desc: "A responsive electronics e-commerce website built using HTML, CSS, Bootstrap, JavaScript, React, and JSON Server, featuring product listings and dynamic data handling.",
-        img: electroMart,
-        live: "https://electromart8866.netlify.app",
-        github: "https://github.com/parmarraj8866/ElectroMart.git",
-    },
-    {
         title: "Food Order Website",
+        tech: "React, Redux Toolkit",
         desc: "A modern and responsive food ordering website built with React, featuring dynamic menus, smooth UI interactions, and efficient state management.",
         img: foodorder,
         live: "https://raj-food-redux-toolkit.netlify.app",

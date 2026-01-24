@@ -17,8 +17,8 @@ function Projects(darkMode) {
                   src={p.img}
                   style={{
                     objectFit: "cover",
-                    width : "100%",
-                    height : "200px"
+                    width: "100%",
+                    height: "200px",
                   }}
                   className="card-img-top border rounded-2"
                   alt={p.title}
@@ -26,6 +26,13 @@ function Projects(darkMode) {
 
                 <div className="card-body d-flex flex-column">
                   <h5 className="card-title">{p.title}</h5>
+                  {/* <small className=" mb-2">
+                    <strong >Tech :</strong> {p.tech}
+                  </small> */}
+                  <small className="text-muted mb-2 fs-6">
+                  {p.tech}
+                  </small>
+                  
                   <p className="card-text flex-grow-1">{p.desc}</p>
                   <div className="mt-3 d-flex justify-content-between">
                     <a
