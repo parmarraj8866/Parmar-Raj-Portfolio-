@@ -10,15 +10,15 @@ export const education = [
     {
         degree: "Full Stack Development",
         school: "Red & White Multimedia Education",
-        period: "2024 - 2026",
+        period: "2024 - 2026 ( Present )",
         img: "https://cdn-icons-png.flaticon.com/512/1055/1055646.png",
         details:
             "Learning and building projects with HTML, CSS, JavaScript, React, Node.js, and MongoDB.",
     },
     {
         degree: "Bachelor of Commerce (BCom)",
-        school: "RC College",
-        period: "2023 - 2027",
+        school: "RC College of Commerce",
+        period: "2023 - 2027 ( Present )",
         img: "https://cdn-icons-png.flaticon.com/512/1055/1055652.png",
         details:
             "Undergraduate course in Commerce, focusing on accounting, finance, and business studies.",
