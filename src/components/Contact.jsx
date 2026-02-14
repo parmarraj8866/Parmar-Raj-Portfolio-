@@ -1,6 +1,6 @@
 import { contactDetails } from "../Data/arrStore";
 
-function Contact({ darkMode }) {
+function Contact() {
   return (
     <section id="contact" className="section bg-dark text-light py-5">
       <div className="container-lg">
